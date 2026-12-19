@@ -176,3 +176,9 @@ Explore more projects on my [Portfolio](https://naveenkumar-portfolio-livid.verc
     <img src="https://leetcard.jacoblin.cool/naveen63?theme=dark&ext=heatmap" alt="LeetCode Statistics"/>
   </a>
 </p>
+
+---
+
+## 📈 GitHub Activity Graph
+
+[![GitHub Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=naveen-637&theme=tokyo-night&hide_border=true)](https://github.com/naveen-637)
