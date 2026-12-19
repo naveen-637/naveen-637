@@ -182,3 +182,10 @@ Explore more projects on my [Portfolio](https://naveenkumar-portfolio-livid.verc
 ## 📈 GitHub Activity Graph
 
 [![GitHub Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=naveen-637&theme=tokyo-night&hide_border=true)](https://github.com/naveen-637)
+
+---
+
+## 🚀 Latest Projects
+
+<!-- PROJECTS:START -->
+<!-- PROJECTS:END -->
