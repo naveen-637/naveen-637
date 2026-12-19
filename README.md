@@ -166,3 +166,13 @@ Explore more projects on my [Portfolio](https://naveenkumar-portfolio-livid.verc
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/naveen-637/naveen-637/output/github-snake.svg"/>
   <img alt="Contribution Snake" src="https://raw.githubusercontent.com/naveen-637/naveen-637/output/github-snake.svg"/>
 </picture>
+
+---
+
+## 🧩 LeetCode Statistics
+
+<p align="center">
+  <a href="https://leetcode.com/u/naveen63/">
+    <img src="https://leetcard.jacoblin.cool/naveen63?theme=dark&ext=heatmap" alt="LeetCode Statistics"/>
+  </a>
+</p>
