@@ -57,11 +57,11 @@ Intelligent agents and Generative AI workflows.
 <summary>Recently updated projects</summary>
 
 <!-- PROJECTS:START -->
+- [LearnLoop-AI](https://github.com/naveen-637/LearnLoop-AI) — JavaScript
 - [AccessAble-AI](https://github.com/naveen-637/AccessAble-AI) — TypeScript
 - [nala-ai](https://github.com/naveen-637/nala-ai) — Python
 - [portfolio_n](https://github.com/naveen-637/portfolio_n) — TypeScript
 - [smart_traffic_management_system](https://github.com/naveen-637/smart_traffic_management_system) — JavaScript
-- [ollama-rag-ai-assistant](https://github.com/naveen-637/ollama-rag-ai-assistant) — Python
 <!-- PROJECTS:END -->
 
 </details>
